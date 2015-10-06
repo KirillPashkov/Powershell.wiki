@@ -3,7 +3,7 @@ EmailDistribution работает на основе входного CSV фай
 Существует возможность настройки предопределенных значений и действий в работе средством конфигурационного файла в текущей директории программы. Файл должен иметь имя - configuration.xml
 
 Пример элементов XML файла:
-`
+```xml
 <?xml version="1.0" encoding="windows-1251" ?>
 <EmailDistribution Name="Email Distribution" Description="Email Distribution Utility">
 	<Configuration Configuration="Configuration Units">
@@ -42,4 +42,4 @@ EmailDistribution работает на основе входного CSV фай
 		</UpdateServer>	
 	</Configuration>
 </EmailDistribution>
-`
+```
