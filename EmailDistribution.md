@@ -4,7 +4,6 @@ EmailDistribution работает на основе входного CSV фай
 
 Пример элементов XML файла:
 ```xml
-<?xml version="1.0" encoding="windows-1251" ?>
 <EmailDistribution Name="Email Distribution" Description="Email Distribution Utility">
 	<Configuration Configuration="Configuration Units">
 		<Email>
@@ -37,7 +36,10 @@ EmailDistribution работает на основе входного CSV фай
 		<ADLookupSkip ADLookupSkip="Force to skip AD user account lookup">
 			<Enable>False</Enable>
 		</ADLookupSkip>
-		<UpdateServer UpdateServer="Hostname or ip adress to be checked for available updates">
+		<TextPatternSkip TextPatternSkip="Force to skip text pattern load">
+			<Enable>False</Enable>	
+		</TextPatternSkip>
+		<UpdateServer>
 			<Adress>wgo-it000000601</Adress>
 		</UpdateServer>	
 	</Configuration>
