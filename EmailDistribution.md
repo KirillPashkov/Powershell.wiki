@@ -7,11 +7,13 @@ EmailDistribution работает на основе входного CSV фай
 <EmailDistribution Name="Email Distribution" Description="Email Distribution Utility">
 	<Configuration Configuration="Configuration Units">
 		<Email>
-			<SmtpServer>smtp1.go.rshbank.ru</SmtpServer>
+			<SmtpServer>smtpsrv</SmtpServer>
 			<FromAdress>PashkovKM@RSHB.ru</FromAdress>
 			<DisplayName>Pashkov Kirill</DisplayName>	
 			<Subject>Weekly Announce</Subject>
 			<Priority>Normal</Priority>			
+			<Cc Cc="Recepient copy. Use ',' as separator for multiplue values"></Cc>
+			<Bcc Bcc="Recepient hidden copy. Use ',' as separator for multiplue values"></Bcc>
 		</Email>
 		<ADFilter ADFilter="AD search patterns for user accounts lookup">
 			<Filter>DisplayName</Filter>
@@ -40,7 +42,7 @@ EmailDistribution работает на основе входного CSV фай
 			<Enable>False</Enable>	
 		</TextPatternSkip>
 		<UpdateServer>
-			<Adress>wgo-it000000601</Adress>
+			<Adress>hostname</Adress>
 		</UpdateServer>	
 	</Configuration>
 </EmailDistribution>
