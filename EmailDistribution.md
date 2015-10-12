@@ -34,7 +34,7 @@ EmailDistribution работает на основе входного CSV фай
 			<Tag>{CUSTOM1}</Tag>
 		</PatternTag>
 		<Log Log="Logs folder path">
-			<!--If not set uses default value is C:\Users\%USERNAME%~1\AppData\Local\Temp-->
+			<!--If not set uses default. Default value is C:\Users\%USERNAME%~1\AppData\Local\Temp-->
 			<Path></Path>
 		</Log>
 		<ADLookupSkip ADLookupSkip="Force to skip AD user account lookup">
